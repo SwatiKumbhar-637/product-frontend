@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8082/api/products";
+const API_URL = "https://product-backend-smuy.onrender.com/api/products";
 
 export const getAllProducts = () => {
   return axios.get(API_URL);
